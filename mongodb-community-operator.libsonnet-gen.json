@@ -1,0 +1,10 @@
+{
+  "description": "mongodb-community-operator jsonnet library",
+  "groups": "mongodbcommunity.mongodb.com",
+  "discover": {
+    "type": "github",
+    "repo": "https://github.com/mongodb/mongodb-kubernetes-operator",
+    "crdPath": "config/crd/bases",
+    "versionLimit": 4
+  }
+}
